@@ -7,17 +7,19 @@ Curious about the whole pipeline: kernels and inference servers at the bottom, o
 
 ## Awards
 
-🥇 **1st Place** — Computer Use Agents Hackathon, H Company × 42AI · 2026  
-🥇 **1st Place out of 421 teams** — Battle Dev, Thales algorithmic competition · 2026  
-🥇 **1st Place** — HrFlow.ai GenAI & HR Hackathon · 2026  
-🎖️ **National Finalist** — Gradient, Prologin × Mistral AI algorithmic competition · 2026  
-🏅 **Finalist** — Mistral AI Vibe Hackathon · 2026  
-🏅 **Finalist** — Hi!Paris × HEC × Polytechnique Hackathon · 2025  
+🥇 **1st Place:** Computer Use Agents Hackathon, H Company × 42AI · 2026  
+🥇 **1st Place out of 421 teams:** Battle Dev, Thales algorithmic competition · 2026  
+🥇 **1st Place:** HrFlow.ai GenAI & HR Hackathon · 2026  
+🎖️ **National Finalist:** Gradient, Prologin × Mistral AI algorithmic competition · 2026  
+🏅 **Finalist:** Mistral AI Vibe Hackathon · 2026  
+🏅 **Finalist:** Hi!Paris × HEC × Polytechnique Hackathon · 2025  
 
 ## Security Advisories (vLLM)
 
-**High** — [GHSA-q9v9-qpjp-fc24](https://github.com/vllm-project/vllm/security/advisories/GHSA-q9v9-qpjp-fc24): unauthenticated engine crash via out-of-range token ids · reported, and wrote the fix in [#62911](https://github.com/vllm-project/vllm/pull/62911)  
-**Moderate** — [GHSA-cxp3-rrj9-4m92](https://github.com/vllm-project/vllm/security/advisories/GHSA-cxp3-rrj9-4m92): unauthenticated memory-exhaustion DoS via crafted audio sample rate · reported
+**High:** [GHSA-q9v9-qpjp-fc24](https://github.com/vllm-project/vllm/security/advisories/GHSA-q9v9-qpjp-fc24), unauthenticated engine crash via out-of-range token ids  
+&emsp;Reported, and wrote the fix in [#62911](https://github.com/vllm-project/vllm/pull/62911)  
+**Moderate:** [GHSA-cxp3-rrj9-4m92](https://github.com/vllm-project/vllm/security/advisories/GHSA-cxp3-rrj9-4m92), unauthenticated memory-exhaustion DoS via crafted audio sample rate  
+&emsp;Reported
 
 ## Contact
 
