@@ -16,9 +16,9 @@ Curious about the whole pipeline: kernels and inference servers at the bottom, o
 
 ## Security Advisories (vLLM)
 
-**High:** [GHSA-q9v9-qpjp-fc24](https://github.com/vllm-project/vllm/security/advisories/GHSA-q9v9-qpjp-fc24), unauthenticated engine crash via out-of-range token ids  
+**High:** unauthenticated engine crash via out-of-range token ids · [GHSA-q9v9](https://github.com/vllm-project/vllm/security/advisories/GHSA-q9v9-qpjp-fc24)  
 &emsp;Reported, and wrote the fix in [#62911](https://github.com/vllm-project/vllm/pull/62911)  
-**Moderate:** [GHSA-cxp3-rrj9-4m92](https://github.com/vllm-project/vllm/security/advisories/GHSA-cxp3-rrj9-4m92), unauthenticated memory-exhaustion DoS via crafted audio sample rate  
+**Moderate:** unauthenticated memory-exhaustion DoS via crafted audio sample rate · [GHSA-cxp3](https://github.com/vllm-project/vllm/security/advisories/GHSA-cxp3-rrj9-4m92)  
 &emsp;Reported
 
 ## Contact
